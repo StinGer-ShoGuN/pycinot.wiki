@@ -1,1 +1,1 @@
-Welcome to the pycinot wiki!
+See [[Quick-Start]]
